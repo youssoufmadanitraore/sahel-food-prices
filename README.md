@@ -5,6 +5,7 @@
 Dashboard interactif pour explorer l'évolution des prix des denrées de base (riz, mil, maïs, sorgho, etc.) sur les marchés du Mali, du Burkina Faso et du Niger, de janvier 2015 à mars 2026.
 
 ![Aperçu du dashboard](docs/dashboard.png)
+Dashboard en ligne : https://sahel-prix-alimentaires.streamlit.app/
 
 ## Ce que fait le projet
 
